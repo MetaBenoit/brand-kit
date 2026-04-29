@@ -26,6 +26,7 @@
     "dev": "tsup --watch",
     "typecheck": "tsc --noEmit",
     "lint": "echo 'lint pending; eslint config arrives in v0.2'",
+    "prepare": "tsup",
     "release": "changeset publish"
   },
   "peerDependencies": {
