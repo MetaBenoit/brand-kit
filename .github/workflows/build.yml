@@ -1,0 +1,21 @@
+name: Build
+
+# Caller for the MetaBenoit reusable frontend build.
+# brand-kit is a library (tsup), not a Vite app, but the reusable workflow's
+# install + lint + build + bundle-summary steps work either way.
+#
+# No VITE_SUPABASE_* secrets are needed; the reusable workflow accepts them
+# as optional inputs.
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  build:
+    uses: MetaBenoit/.github/.github/workflows/frontend-build.yml@main
+    with:
+      node-version: '20'
+      working-directory: '.'
+      bundle-summary: false

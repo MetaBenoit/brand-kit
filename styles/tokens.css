@@ -1,0 +1,52 @@
+/*
+ * brand-kit tokens
+ *
+ * Stable CSS variables that any consumer can use directly in CSS files.
+ * The active brand's primary colors are also injected by <BrandProvider>;
+ * these are the universal tokens (spacing, radii) that don't vary per brand.
+ *
+ * Import after reset.css, before your app styles:
+ *   import '@metabenoit/brand-kit/styles/reset.css'
+ *   import '@metabenoit/brand-kit/styles/tokens.css'
+ */
+
+:root {
+  /* Spacing — 8px base scale */
+  --bk-space-0: 0;
+  --bk-space-1: 4px;
+  --bk-space-2: 8px;
+  --bk-space-3: 12px;
+  --bk-space-4: 16px;
+  --bk-space-5: 24px;
+  --bk-space-6: 32px;
+  --bk-space-7: 48px;
+  --bk-space-8: 64px;
+  --bk-space-9: 96px;
+  --bk-space-10: 128px;
+
+  /* Radii */
+  --bk-radius-sm: 4px;
+  --bk-radius-md: 8px;
+  --bk-radius-lg: 12px;
+  --bk-radius-xl: 16px;
+  --bk-radius-2xl: 24px;
+  --bk-radius-full: 9999px;
+
+  /* Type scale */
+  --bk-text-xs: 0.75rem;
+  --bk-text-sm: 0.875rem;
+  --bk-text-base: 1rem;
+  --bk-text-lg: 1.125rem;
+  --bk-text-xl: 1.25rem;
+  --bk-text-2xl: 1.5rem;
+  --bk-text-3xl: 1.875rem;
+  --bk-text-4xl: 2.25rem;
+  --bk-text-5xl: 3rem;
+  --bk-text-6xl: 3.75rem;
+  --bk-text-7xl: 4.5rem;
+
+  /* Line heights */
+  --bk-leading-tight: 1.1;
+  --bk-leading-snug: 1.3;
+  --bk-leading-relaxed: 1.6;
+}

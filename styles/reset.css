@@ -1,0 +1,43 @@
+/*
+ * brand-kit reset
+ * Opinionated, brand-neutral. Sets sensible defaults that brand components rely on.
+ * Import once near the root of your app:
+ *   import '@metabenoit/brand-kit/styles/reset.css'
+ */
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+
+body {
+  margin: 0;
+  font-family: var(--brand-font-sans, system-ui, -apple-system, sans-serif);
+  color: var(--brand-color-text, #1a1a1a);
+  background: var(--brand-color-bg, #ffffff);
+  line-height: 1.5;
+}
+
+img, picture, video, canvas, svg {
+  display: block;
+  max-width: 100%;
+}
+
+input, button, textarea, select {
+  font: inherit;
+  color: inherit;
+}
+
+p, h1, h2, h3, h4, h5, h6 {
+  overflow-wrap: break-word;
+}
+
+#root, #__next {
+  isolation: isolate;
+}
